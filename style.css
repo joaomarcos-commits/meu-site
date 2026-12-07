@@ -1,4 +1,3 @@
-
 :root {
     color-scheme: dark;
     --fundo: #11111b;
@@ -288,7 +287,6 @@ main {
     overflow: hidden;
     box-shadow: var(--sombra);
 
-    /* Movimento independente da animação de entrada */
     translate: 0 0;
 
     transition:
@@ -297,8 +295,6 @@ main {
         box-shadow 0.35s ease,
         border-color 0.35s ease;
 }
-
-/* SUBIR AO PASSAR O MOUSE */
 
 .projeto-card:hover {
     translate: 0 -12px;
