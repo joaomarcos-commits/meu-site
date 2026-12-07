@@ -1,16 +1,6 @@
 
 :root {
-    --fundo: #f5f5fa;
-    --texto: #171725;
-    --cartao: #ffffff;
-    --destaque: #6c63ff;
-    --destaque-hover: #554be0;
-    --texto-secundario: #686879;
-    --borda: #e5e5ed;
-    --sombra: 0 10px 35px rgba(0, 0, 0, 0.06);
-}
-
-body.escuro {
+    color-scheme: dark;
     --fundo: #11111b;
     --texto: #f5f5ff;
     --cartao: #1b1b29;
@@ -19,6 +9,18 @@ body.escuro {
     --texto-secundario: #aaaaba;
     --borda: #303041;
     --sombra: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+body.claro {
+    color-scheme: light;
+    --fundo: #f5f5fa;
+    --texto: #171725;
+    --cartao: #ffffff;
+    --destaque: #6c63ff;
+    --destaque-hover: #554be0;
+    --texto-secundario: #686879;
+    --borda: #e5e5ed;
+    --sombra: 0 10px 35px rgba(0, 0, 0, 0.06);
 }
 
 * {
@@ -570,15 +572,4 @@ footer {
         transform: none;
     }
 
-}
-.projeto-card:hover,
-.projeto-card.revelar.visivel:hover {
-    transform: translateY(-12px) !important;
-    translate: 0 0;
-    box-shadow: 0 18px 40px rgba(108, 99, 255, 0.25);
-    border-color: var(--destaque);
-}
-.projeto-card:hover {
-    outline: 4px solid red !important;
-    transform: translateY(-25px) !important;
 }
