@@ -1,27 +1,40 @@
-
 /* =====================================
-   MODO CLARO E ESCURO
+   MODO ESCURO E CLARO
 ===================================== */
 
 const tema = document.getElementById("tema");
 
 if (tema) {
 
+    const temaSalvo = localStorage.getItem("tema-portfolio");
+
+    document.body.classList.toggle("claro", temaSalvo === "claro");
+
+    function atualizarBotaoTema() {
+
+        const modoClaro = document.body.classList.contains("claro");
+
+        tema.textContent = modoClaro ? "🌙" : "☀️";
+        tema.setAttribute(
+            "aria-label",
+            modoClaro ? "Ativar tema escuro" : "Ativar tema claro"
+        );
+
+    }
+
+    atualizarBotaoTema();
+
     tema.addEventListener("click", function() {
 
-        document.body.classList.toggle("escuro");
+        document.body.classList.toggle("claro");
 
-        if (document.body.classList.contains("escuro")) {
+        const modoAtual = document.body.classList.contains("claro")
+            ? "claro"
+            : "escuro";
 
-            tema.textContent = "☀️";
-            tema.setAttribute("aria-label", "Ativar tema claro");
+        localStorage.setItem("tema-portfolio", modoAtual);
 
-        } else {
-
-            tema.textContent = "🌙";
-            tema.setAttribute("aria-label", "Ativar tema escuro");
-
-        }
+        atualizarBotaoTema();
 
     });
 
